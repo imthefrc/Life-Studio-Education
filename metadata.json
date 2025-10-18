@@ -1,0 +1,7 @@
+{
+  "name": "Life Studio Education by FRC 🔥",
+  "description": "Your personal studio for learning English from Bengali, with text, voice, and image analysis. By FRC. 🔥",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
